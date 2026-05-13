@@ -1,3 +1,28 @@
 <resources>
-    <string name="app_name">Android_Lab11</string>
+    <string name="app_name">Student List</string>
+
+    <string name="student1">Александр Смирнов</string>
+    <string name="student2">Дмитрий Иванов</string>
+    <string name="student3">Максим Кузнецов</string>
+    <string name="student4">Артем Соколов</string>
+    <string name="student5">Илья Попов</string>
+    <string name="student6">Никита Лебедев</string>
+    <string name="student7">Екатерина Морозова</string>
+    <string name="student8">Сергей Новиков</string>
+    <string name="student9">Мария Виноградова</string>
+    <string name="student10">Анна Петрова</string>
+
+    <string name="student1_desc">Специализация: поиск зарядки от ноутбука. Последний раз видели в библиотеке – спал на клавиатуре, набрав 47 букв "ы" в курсовой.</string>
+    <string name="student2_desc">Специализация: вечный спорщик. Может доказать, что белое — это черное, главное — найти оппонента.</string>
+    <string name="student3_desc">Специализация: кофе-тестировщик. За день выпивает столько, что его пульс ловит радар ГИБДД.</string>
+    <string name="student4_desc">Специализация: профессиональный дедлайн-менеджер. Сдаёт всё за 2 часа до дедлайна, но всегда успевает.</string>
+    <string name="student5_desc">Специализация: человеческий будильник. Просыпается без звонка и всех на пары поднимает.</string>
+    <string name="student6_desc">Специализация: мастер конспектов. Его тетради продаются на чёрном рынке среди первокурсников.</string>
+    <string name="student7_desc">Специализация: генератор отмазок. "У меня собака съела флешку" — это она придумала.</string>
+    <string name="student8_desc">Специализация: вечный должник. Всегда кому-то должен, но никто не помнит за что.</string>
+    <string name="student9_desc">Специализация: панический гуглильщик. За 5 минут до экзамена гуглит "что такое база данных".</string>
+    <string name="student10_desc">Специализация: организатор движухи. Пока она не скажет "пойдёмте обедать", никто не голодный.</string>
+
+
+    <string name="years_old">%d лет</string>
 </resources>
