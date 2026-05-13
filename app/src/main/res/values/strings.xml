@@ -1,3 +1,4 @@
+
 <resources>
     <string name="app_name">Student List</string>
 
@@ -22,7 +23,8 @@
     <string name="student8_desc">Специализация: вечный должник. Всегда кому-то должен, но никто не помнит за что.</string>
     <string name="student9_desc">Специализация: панический гуглильщик. За 5 минут до экзамена гуглит "что такое база данных".</string>
     <string name="student10_desc">Специализация: организатор движухи. Пока она не скажет "пойдёмте обедать", никто не голодный.</string>
-
+    <string name="expand_button_content_description">Развернуть или свернуть</string>
+    <string name="about">О студенте</string>
 
     <string name="years_old">%d лет</string>
 </resources>
