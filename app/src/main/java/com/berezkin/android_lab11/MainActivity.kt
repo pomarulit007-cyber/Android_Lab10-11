@@ -26,6 +26,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import com.berezkin.android_lab11.ui.theme.Android_Lab11Theme
 import androidx.compose.material3.Card
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -50,7 +52,9 @@ fun StudentIcon(
     Image(
         modifier = modifier
             .size(dimensionResource(R.dimen.image_size))
-            .padding(dimensionResource(R.dimen.padding_small)),
+            .padding(dimensionResource(R.dimen.padding_small))
+            .clip(MaterialTheme.shapes.small),
+        contentScale = ContentScale.Crop,
         painter = painterResource(studentIcon),
         contentDescription = null
     )
@@ -109,6 +113,14 @@ fun StudentApp() {
 @Preview
 @Composable
 fun StudentPreview() {
+    Android_Lab11Theme {
+        StudentApp()
+    }
+}
+
+@Preview
+@Composable
+fun StudentDarkThemePreview() {
     Android_Lab11Theme {
         StudentApp()
     }
